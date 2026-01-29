@@ -1,0 +1,9 @@
+services:
+  orange-bot:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+    shm_size: 2g
+    #restart: unless-stopped
